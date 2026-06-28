@@ -1,0 +1,19 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    
+    // Turn off automatic suggestions while typing
+   // "editor.quickSuggestions": {
+        "comments": "off",
+        "strings": "off",
+        "other": "off"
+   // },
+    
+    // Turn off suggestions when you press Tab
+   // "editor.tabCompletion": "off",
+    
+    // Turn off suggestions that pop up when you type special characters
+   // "editor.suggestOnTriggerCharacters": false,
+    
+    // Turn off inline suggestions (like Copilot-style gray text)
+   // "editor.inlineSuggest.enabled": false
+}
